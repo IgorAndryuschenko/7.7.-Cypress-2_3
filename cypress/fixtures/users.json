@@ -1,0 +1,18 @@
+{
+  "newUser": {
+    "firstName": "John",
+    "surName": "Doe"
+  },
+  "userToEdit": {
+    "firstName": "Ig",
+    "surName": "Doe"
+  },
+  "updatedUser": {
+    "firstName": "Og",
+    "surName": "ffff"
+  },
+  "userToDelete": {
+    "firstName": "Delete",
+    "surName": "Me"
+  }
+}
